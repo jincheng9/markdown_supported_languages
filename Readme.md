@@ -104,6 +104,14 @@ bool getBit(int num, int i) {
 
  * fortran ('*.f', '*.f90')
 
+ * F#
+
+	 * Source ('*.fs')
+	
+	 * Signature ('*.fsi')
+	
+	 * Script ('*.fsx')
+
  * gas ('*.s', '*.S')
 
  * genshi ('*.kid')
