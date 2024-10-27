@@ -160,7 +160,7 @@ bool getBit(int num, int i) {
 
  * mason ('*.mhtml', '*.mc', '*.mi', 'autohandler', 'dhandler')
 
- * markdown ('*.md')
+ * markdown ('*.md', '*.markdown')
 
  * modelica ('*.mo')
 
