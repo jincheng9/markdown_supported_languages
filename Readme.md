@@ -1,8 +1,8 @@
 # Markdown Supported Languages
 
-## Codeblocks need to specify language for syntax highlighting
+## Code blocks need a language specified for syntax highlighting
 
-### Example for highlighting c++ code in markdown texts
+### Example of highlighting C++ code in Markdown
 
 ```` text
 ```cpp
@@ -12,7 +12,7 @@ bool getBit(int num, int i) {
 ```
 ````
 
-Which becomes:
+This renders as:
 
 ``` cpp
 bool getBit(int num, int i) {
@@ -22,9 +22,9 @@ bool getBit(int num, int i) {
 
 ---
 
-**Note**: The programming languages supported by the markdown depends on the markdown editor you use. The editor need to detect the language and do the syntax highlight.
+**Note**: The programming languages supported by Markdown depend on the Markdown editor you use. The editor needs to detect the language and apply syntax highlighting.
 
-* For example, Bitbucket describes its [Bitbucket markdown supported languages](https://bitbucket.org/tutorials/markdowndemo/src/master/#markdown-header-code-and-syntax-highlighting).
+* For example, Bitbucket describes its [supported Markdown languages](https://bitbucket.org/tutorials/markdowndemo/src/master/#markdown-header-code-and-syntax-highlighting).
 
 ## Full list of supported languages
 
