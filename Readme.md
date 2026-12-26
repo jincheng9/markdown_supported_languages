@@ -198,6 +198,8 @@ bool getBit(int num, int i) {
 
  * pov ('*.pov', '*.inc')
 
+ * powershell ('*.ps1')
+
  * prolog ('*.prolog', '*.pro', '*.pl')
 
  * properties ('*.properties')
